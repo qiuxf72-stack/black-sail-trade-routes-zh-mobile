@@ -1,0 +1,1 @@
+export function createMulberry32(seed=1){return ()=>{let bits=seed+=0x6D2B79F5;bits=Math.imul(bits^bits>>>15,bits|1);bits^=bits+Math.imul(bits^bits>>>7,bits|61);return ((bits^bits>>>14)>>>0)/4294967296;};}
