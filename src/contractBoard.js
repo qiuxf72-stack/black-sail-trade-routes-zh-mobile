@@ -5,7 +5,7 @@ export function listHarborContracts(state,port){
  const sector={x:harbor.x-20,z:harbor.z+25};
  return [
   {kind:'freight',name:'极速货运',detail:quantity+' '+commodities[item]+' 运往 '+harbor.name+' · 120秒',reward:100+quantity*8,destination,item,quantity,point:harbor},
-  {kind:'hunt',name:'海盗悬赏',detail:'击沉标记的皇家护卫舰',reward:165,point:sector},
+  {kind:'hunt',name:'剿盗悬赏',detail:'击沉标记的海盗船',reward:165,point:sector},
   {kind:'salvage',name:'沉船打捞',detail:'打捞标记的宝箱',reward:90,point:{x:sector.x+9,z:sector.z+8}}
  ];
 }
